@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jasa service AC profesional untuk bongkar pasang, isi freon, cuci AC, dan perbaikan AC. Respon cepat dan bergaransi.">
-  <title>AC Serbu - Jasa Service AC Profesional</title>
+  <title>AC Komet Serbu - Jasa Service AC Profesional</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -57,10 +57,10 @@
     .logo { display: flex; align-items: center; gap: 10px; color: var(--navy); font-weight: 800; font-size: 22px; }
     .logo-mark {
       width: 44px; height: 44px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--blue), var(--cyan));
-      display: grid; place-items: center; color: white; font-size: 20px;
-      box-shadow: 0 7px 18px rgba(8,122,194,.22);
+      display: grid; place-items: center;
+      filter: drop-shadow(0 7px 12px rgba(8,122,194,.20));
     }
+    .logo-mark svg { width: 44px; height: 44px; display: block; }
     .nav-links { display: flex; align-items: center; gap: 30px; font-size: 14px; font-weight: 700; }
     .nav-links a { transition: .25s; }
     .nav-links a:hover { color: var(--blue); }
@@ -230,6 +230,7 @@
       .nav-links { top: 68px; }
       .logo { font-size: 18px; }
       .logo-mark { width: 38px; height: 38px; }
+      .logo-mark svg { width: 38px; height: 38px; }
       .nav-cta { display: none; }
       .hero { min-height: 580px; background-position: 58% center; }
       .hero-content { width: 100%; max-width: 600px; padding: 55px 0; }
@@ -276,8 +277,27 @@
   <header>
     <nav class="container nav">
       <a class="logo" href="#">
-        <span class="logo-mark"><i class="fa-solid fa-snowflake"></i></span>
-        <span>AC Serbu</span>
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" aria-label="Logo Siger modern AC Komet Serbu">
+            <defs>
+              <linearGradient id="siger-navy" x1="8" y1="5" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#087ac2"/>
+                <stop offset="1" stop-color="#071d33"/>
+              </linearGradient>
+              <linearGradient id="siger-orange" x1="20" y1="14" x2="46" y2="43" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ffc45b"/>
+                <stop offset="1" stop-color="#ff7417"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="31" fill="url(#siger-navy)"/>
+            <path d="M13 37C16 24 23 13 32 13s16 11 19 24c-8-4-13-6-19-6s-11 2-19 6Z" fill="url(#siger-orange)"/>
+            <path d="M18 38c5-3 9-5 14-5s9 2 14 5c-4 8-8 12-14 12s-10-4-14-12Z" fill="#fff"/>
+            <path d="M22 37c3-2 6-3 10-3s7 1 10 3c-3 6-6 8-10 8s-7-2-10-8Z" fill="#ff7a1a"/>
+            <circle cx="32" cy="32" r="3" fill="#fff"/>
+            <path d="M32 13c-2 6-2 10-1 16M24 16c-1 5-1 9 1 13M40 16c1 5 1 9-1 13" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>AC Komet Serbu</span>
       </a>
       <button class="menu-btn" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
       <div class="nav-links" id="navLinks">
@@ -299,7 +319,7 @@
           <h1>AC Sejuk, <span>Rumah Nyaman</span></h1>
           <p>Solusi perawatan dan perbaikan AC cepat, bersih, dan bergaransi. Teknisi berpengalaman siap datang ke rumah Anda.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://wa.me/62895357748996?text=Halo%20AC%20Serbu,%20saya%20ingin%20memesan%20jasa%20service%20AC" target="_blank" rel="noopener">
+            <a class="btn btn-primary" href="https://wa.me/62895357748996?text=Halo%20AC%20Komet%20Serbu,%20saya%20ingin%20memesan%20jasa%20service%20AC" target="_blank" rel="noopener">
               <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
             </a>
             <a class="btn btn-outline" href="#layanan"><i class="fa-solid fa-list"></i> Lihat Layanan</a>
@@ -374,7 +394,7 @@
         <div class="about-copy">
           <div class="section-kicker">Tentang Kami</div>
           <h2>Nyaman Sejak Pertama Kali Dikunjungi</h2>
-          <p>AC Serbu adalah penyedia jasa perawatan dan perbaikan AC yang mengutamakan kualitas, kecepatan, dan kenyamanan pelanggan.</p>
+          <p>AC Komet Serbu adalah penyedia jasa perawatan dan perbaikan AC yang mengutamakan kualitas, kecepatan, dan kenyamanan pelanggan.</p>
           <ul class="feature-list">
             <li><i class="fa-solid fa-circle-check"></i> Teknisi Profesional</li>
             <li><i class="fa-solid fa-circle-check"></i> Layanan Bergaransi</li>
@@ -412,7 +432,7 @@
           <p>Tim kami akan segera menghubungi Anda untuk mengonfirmasi jadwal kunjungan.</p>
           <ul class="contact-list">
             <li><i class="fa-solid fa-phone"></i><div><span>Telepon / WhatsApp</span><strong>+62 895-3577-48996</strong></div></li>
-            <li><i class="fa-solid fa-envelope"></i><div><span>Email</span><strong>halo@acserbu.com</strong></div></li>
+            <li><i class="fa-solid fa-envelope"></i><div><span>Email</span><strong>halo@ackometserbu.com</strong></div></li>
             <li><i class="fa-solid fa-location-dot"></i><div><span>Wilayah Layanan</span><strong>Kota Anda dan Sekitarnya</strong></div></li>
           </ul>
         </div>
@@ -434,14 +454,33 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <a class="logo" href="#"><span class="logo-mark"><i class="fa-solid fa-snowflake"></i></span><span>AC Serbu</span></a>
+          <a class="logo" href="#">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <defs>
+                  <linearGradient id="footer-siger-navy" x1="8" y1="5" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#087ac2"/><stop offset="1" stop-color="#071d33"/>
+                  </linearGradient>
+                  <linearGradient id="footer-siger-orange" x1="20" y1="14" x2="46" y2="43" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#ffc45b"/><stop offset="1" stop-color="#ff7417"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="32" cy="32" r="31" fill="url(#footer-siger-navy)"/>
+                <path d="M13 37C16 24 23 13 32 13s16 11 19 24c-8-4-13-6-19-6s-11 2-19 6Z" fill="url(#footer-siger-orange)"/>
+                <path d="M18 38c5-3 9-5 14-5s9 2 14 5c-4 8-8 12-14 12s-10-4-14-12Z" fill="#fff"/>
+                <path d="M22 37c3-2 6-3 10-3s7 1 10 3c-3 6-6 8-10 8s-7-2-10-8Z" fill="#ff7a1a"/>
+                <circle cx="32" cy="32" r="3" fill="#fff"/>
+              </svg>
+            </span>
+            <span>AC Komet Serbu</span>
+          </a>
           <p>Mitra terpercaya untuk perawatan dan perbaikan AC Anda. Cepat, rapi, dan bergaransi.</p>
         </div>
         <div class="footer-col"><h4>Navigasi</h4><ul><li><a href="#">Beranda</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#tentang">Tentang Kami</a></li><li><a href="#kontak">Kontak</a></li></ul></div>
         <div class="footer-col"><h4>Layanan</h4><ul><li>Cuci AC</li><li>Perbaikan AC</li><li>Isi Freon</li><li>Bongkar Pasang</li></ul></div>
         <div class="footer-col"><h4>Jam Operasional</h4><ul><li>Senin - Jumat: 08.00 - 20.00</li><li>Sabtu - Minggu: 08.00 - 18.00</li><li>Darurat: Hubungi WhatsApp</li></ul></div>
       </div>
-      <div class="footer-bottom">&copy; 2026 AC Serbu. Semua hak dilindungi.</div>
+      <div class="footer-bottom">&copy; 2026 AC Komet Serbu. Semua hak dilindungi.</div>
     </div>
   </footer>
 
@@ -473,7 +512,7 @@
       const jadwal = document.getElementById("jadwal").value;
       const pesan = document.getElementById("pesan").value;
       const text =
-        `Halo AC Serbu,%0A%0A` +
+        `Halo AC Komet Serbu,%0A%0A` +
         `Nama: ${encodeURIComponent(nama)}%0A` +
         `WhatsApp: ${encodeURIComponent(telepon)}%0A` +
         `Layanan: ${encodeURIComponent(layanan)}%0A` +
